@@ -20,8 +20,8 @@
     font-size="74"
     letter-spacing="-2"
   >
-    <tspan class="monogram">S</tspan>
+    <tspan class="monogram">R</tspan>
     <tspan class="amp" font-style="normal" font-size="48" dx="2" dy="-6">&amp;</tspan>
-    <tspan class="monogram" dx="2" dy="6">V</tspan>
+    <tspan class="monogram" dx="2" dy="6">R</tspan>
   </text>
 </svg>
