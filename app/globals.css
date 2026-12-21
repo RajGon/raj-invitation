@@ -1,0 +1,308 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+/* Royal Emerald & Gold (default) + curated royal heritage themes */
+:root,
+:root[data-theme='emerald'] {
+  --dark: #0f2a24;
+  --dark-card: #17382f;
+  --accent: #e6c27a;
+  --cream: #f6f1e4;
+  --peach: #e9efe2;
+  --card-tint: #dde7d6;
+  --heading: #1f5a45;
+  --body: #1c2b25;
+  --petal: #f2a7b5;
+  --white: #ffffff;
+}
+
+:root[data-theme='maroon'] {
+  --dark: #2c0d16;
+  --dark-card: #3e1420;
+  --accent: #e8c57c;
+  --cream: #faf3ea;
+  --peach: #f4e6e1;
+  --card-tint: #ecd8d1;
+  --heading: #6d1c30;
+  --body: #2b151a;
+  --petal: #f3a6b4;
+}
+
+:root[data-theme='peacock'] {
+  --dark: #0e1c32;
+  --dark-card: #162a47;
+  --accent: #ecc982;
+  --cream: #f8f4eb;
+  --peach: #e9edf4;
+  --card-tint: #dbe2ee;
+  --heading: #1c3c68;
+  --body: #172130;
+  --petal: #f0adc0;
+}
+
+:root[data-theme='plum'] {
+  --dark: #291322;
+  --dark-card: #3a1c30;
+  --accent: #ecc48b;
+  --cream: #fbf4f0;
+  --peach: #f4e7e9;
+  --card-tint: #ebd7da;
+  --heading: #682a48;
+  --body: #2a1822;
+  --petal: #f4a8b8;
+}
+
+:root[data-theme='sandalwood'] {
+  --dark: #221912;
+  --dark-card: #33251b;
+  --accent: #e8c47a;
+  --cream: #faf4e8;
+  --peach: #f1e7d7;
+  --card-tint: #e6d9c3;
+  --heading: #624324;
+  --body: #261d15;
+  --petal: #f1a9b4;
+}
+
+/* Light heritage palettes */
+:root[data-theme='ivory'] {
+  --dark: #f5ecdc;
+  --dark-card: #fdf9f1;
+  --accent: #8c5f18;
+  --cream: #fffdf8;
+  --peach: #efe3cf;
+  --card-tint: #e6d7be;
+  --heading: #734912;
+  --body: #2f2218;
+  --petal: #e99ba8;
+  --on-dark: #2b1e14;
+  --on-accent: #fffdf8;
+  --card-shadow: rgba(78, 52, 24, 0.08);
+}
+
+:root[data-theme='rosewater'] {
+  --dark: #faecea;
+  --dark-card: #fff8f7;
+  --accent: #8a243b;
+  --cream: #fffbfa;
+  --peach: #f4e0de;
+  --card-tint: #ebd0cd;
+  --heading: #7a1e33;
+  --body: #351820;
+  --petal: #e88c9e;
+  --on-dark: #33171e;
+  --on-accent: #fff9f7;
+  --card-shadow: rgba(88, 28, 42, 0.08);
+}
+
+:root[data-theme='celadon'] {
+  --dark: #ebf2eb;
+  --dark-card: #f8fbf7;
+  --accent: #1d5a45;
+  --cream: #fbfcfa;
+  --peach: #dfeade;
+  --card-tint: #d2e1d1;
+  --heading: #194d3b;
+  --body: #1a2d26;
+  --petal: #f09fae;
+  --on-dark: #172a23;
+  --on-accent: #fbfdf9;
+  --card-shadow: rgba(24, 58, 44, 0.08);
+}
+
+:root {
+  --on-dark: var(--cream);
+  --on-accent: var(--dark);
+  --card-shadow: rgba(0, 0, 0, 0.28);
+
+  /* shadcn compatibility, mapped onto the palette */
+  --background: var(--dark);
+  --foreground: var(--white);
+  --card: var(--dark-card);
+  --card-foreground: var(--white);
+  --popover: var(--dark-card);
+  --popover-foreground: var(--white);
+  --primary: var(--heading);
+  --primary-foreground: var(--white);
+  --secondary: var(--card-tint);
+  --secondary-foreground: var(--body);
+  --muted: var(--peach);
+  --muted-foreground: var(--body);
+  --accent-foreground: var(--dark);
+  --destructive: #b42318;
+  --border: color-mix(in srgb, var(--accent) 35%, transparent);
+  --input: var(--border);
+  --ring: var(--accent);
+  --radius: 0.625rem;
+}
+
+@theme inline {
+  --font-sans: var(--font-noto-gujarati), 'Noto Sans Gujarati', sans-serif;
+  --font-serif: var(--font-noto-serif-gujarati), 'Noto Serif Gujarati', serif;
+  --font-cursive: var(--font-great-vibes), 'Great Vibes', 'Brush Script MT', 'Apple Chancery', cursive;
+
+  --color-dark: var(--dark);
+  --color-dark-card: var(--dark-card);
+  --color-accent: var(--accent);
+  --color-cream: var(--cream);
+  --color-peach: var(--peach);
+  --color-card-tint: var(--card-tint);
+  --color-heading: var(--heading);
+  --color-body: var(--body);
+  --color-petal: var(--petal);
+  --color-white: var(--white);
+  --color-on-dark: var(--on-dark);
+  --color-on-accent: var(--on-accent);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+/* Jaali / paisley lattice overlay. The host needs `relative isolate`. */
+.jaali::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--jaali-color, var(--accent));
+  opacity: var(--jaali-opacity, 0.06);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cg fill='none' stroke='black' stroke-width='1.2'%3E%3Cpath d='M22 0 L44 22 L22 44 L0 22 Z'/%3E%3Ccircle cx='22' cy='22' r='6'/%3E%3Cpath d='M22 8 C26 15 29 18 36 22 C29 26 26 29 22 36 C18 29 15 26 8 22 C15 18 18 15 22 8 Z'/%3E%3Cpath d='M3 3 C6 0 10 2 9 6 C8 9 5 8 6 6'/%3E%3C/g%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cg fill='none' stroke='black' stroke-width='1.2'%3E%3Cpath d='M22 0 L44 22 L22 44 L0 22 Z'/%3E%3Ccircle cx='22' cy='22' r='6'/%3E%3Cpath d='M22 8 C26 15 29 18 36 22 C29 26 26 29 22 36 C18 29 15 26 8 22 C15 18 18 15 22 8 Z'/%3E%3Cpath d='M3 3 C6 0 10 2 9 6 C8 9 5 8 6 6'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-size: 44px 44px;
+  mask-size: 44px 44px;
+  -webkit-mask-position: 0 var(--jaali-shift, 0px);
+  mask-position: 0 var(--jaali-shift, 0px);
+}
+.jaali-dark {
+  --jaali-color: var(--accent);
+}
+.jaali-light {
+  --jaali-color: var(--heading);
+}
+.jaali-carved {
+  --jaali-opacity: 0.32;
+}
+
+/* Jharokha arch shapes */
+.arch-tall {
+  border-radius: 50% 50% 0.75rem 0.75rem / 9rem 9rem 0.75rem 0.75rem;
+}
+.arch {
+  border-radius: 50% 50% 1.25rem 1.25rem / 5rem 5rem 1.25rem 1.25rem;
+}
+.arch-chip {
+  border-radius: 50% 50% 0.75rem 0.75rem / 1.75rem 1.75rem 0.75rem 0.75rem;
+}
+
+.shimmer-text {
+  background-image: linear-gradient(110deg, var(--accent) 38%, var(--on-dark) 50%, var(--accent) 62%);
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4.5s ease-in-out infinite;
+}
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  55%,
+  100% {
+    background-position: 0% 0;
+  }
+}
+
+.diya-flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: flicker 1.4s ease-in-out infinite alternate;
+}
+@keyframes flicker {
+  0% {
+    transform: scale(1, 1) rotate(-2deg);
+    opacity: 0.92;
+  }
+  40% {
+    transform: scale(0.9, 1.1) rotate(2deg);
+    opacity: 1;
+  }
+  70% {
+    transform: scale(1.05, 0.93) rotate(-1deg);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(0.96, 1.06) rotate(1deg);
+    opacity: 1;
+  }
+}
+
+.eq-bar {
+  transform-origin: bottom;
+  animation: eq 0.8s ease-in-out infinite alternate;
+}
+@keyframes eq {
+  from {
+    transform: scaleY(0.3);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .shimmer-text,
+  .diya-flame,
+  .eq-bar {
+    animation: none !important;
+  }
+}
+
+.gold-glow {
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 35%, transparent) 0%, transparent 70%);
+}

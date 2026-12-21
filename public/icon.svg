@@ -1,0 +1,27 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0f2a24; stroke: #e6c27a; }
+    .monogram { fill: #f6d992; }
+    .amp { fill: #ffffff; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #fffdf8; stroke: #8c5f18; }
+      .monogram { fill: #0f2a24; }
+      .amp { fill: #8c5f18; }
+    }
+  </style>
+  <rect class="bg" x="4" y="4" width="172" height="172" rx="38" stroke-width="6" />
+  <text
+    x="90"
+    y="114"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-weight="700"
+    font-size="74"
+    letter-spacing="-2"
+  >
+    <tspan class="monogram">S</tspan>
+    <tspan class="amp" font-style="normal" font-size="48" dx="2" dy="-6">&amp;</tspan>
+    <tspan class="monogram" dx="2" dy="6">V</tspan>
+  </text>
+</svg>
