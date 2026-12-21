@@ -10,8 +10,8 @@ export const extras = {
   },
   countdown: {
     title: 'શુભ ઘડી ની રાહ',
-    dateLabel: '૨૧ એપ્રિલ ૨૦૨૭ · 21 APRIL 2027',
-    target: '2027-04-21T00:00:00+05:30',
+    dateLabel: '૨૬ એપ્રિલ ૨૦૨૭ · 26 APRIL 2027',
+    target: '2027-04-26T00:00:00+05:30',
     units: ['દિવસ', 'કલાક', 'મિનિટ', 'સેકન્ડ'],
   },
   nimantrak: {
