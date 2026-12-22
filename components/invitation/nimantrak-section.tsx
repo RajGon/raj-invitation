@@ -1,3 +1,6 @@
+'use client'
+
+import { useEffect, useState } from 'react'
 import { Download, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { MarigoldToran } from '@/components/assets/marigold-toran'
 import { PaisleyBand } from '@/components/assets/paisley-band'
@@ -10,6 +13,18 @@ export function NimantrakSection() {
   const { nimantrak } = content
   const whatsappNumber = nimantrak.phones[0].tel.replace('+', '')
   const whatsappText = encodeURIComponent(`${extras.nimantrak.rsvp} – ${content.meta.title}`)
+  const [theme, setTheme] = useState<string>('emerald')
+
+  useEffect(() => {
+    const sync = () => setTheme(document.documentElement.dataset.theme || 'emerald')
+    sync()
+    const observer = new MutationObserver(sync)
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] })
+    return () => observer.disconnect()
+  }, [])
+
+  const pdfHref =
+    theme && theme !== 'emerald' ? `/wedding-invitation-${theme}.pdf` : '/wedding-invitation.pdf'
 
   return (
     <section aria-labelledby="nimantrak-heading" className="jaali jaali-dark relative isolate bg-dark">
@@ -69,7 +84,7 @@ export function NimantrakSection() {
             </a>
 
             <a
-              href="/wedding-invitation.pdf"
+              href={pdfHref}
               download="Raj-Riya-Wedding-Invitation.pdf"
               className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-accent/45 bg-dark/60 px-6 py-2.5 font-serif text-sm font-bold text-accent transition-colors hover:bg-accent hover:text-on-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
