@@ -112,7 +112,7 @@ export function WelcomeCurtain() {
       role="dialog"
       aria-modal="true"
       aria-label="Raj and Riya Wedding Invitation"
-      className="fixed inset-0 z-[80] flex justify-center bg-black/50 backdrop-blur-[2px]"
+      className="fixed inset-0 z-[80] flex justify-center bg-black/50 backdrop-blur-[2px] print:hidden"
     >
       <div className="relative h-full w-full max-w-[480px] overflow-hidden shadow-2xl">
         <CurtainValance opening={opening} />

@@ -70,7 +70,7 @@ export function NimantrakSection() {
 
             <a
               href="/wedding-invitation.pdf"
-              download="Sagar-Vina-Wedding-Invitation.pdf"
+              download="Raj-Riya-Wedding-Invitation.pdf"
               className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-accent/45 bg-dark/60 px-6 py-2.5 font-serif text-sm font-bold text-accent transition-colors hover:bg-accent hover:text-on-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               <Download aria-hidden className="size-4" />
