@@ -77,7 +77,7 @@ export function ArchChipGrid({ names }: { names: readonly string[] }) {
     <motion.div
       initial="hidden"
       whileInView="show"
-      viewport={{ once: true, amount: 0.12 }}
+      viewport={{ once: true, amount: 'some' }}
       variants={{ show: { transition: { staggerChildren: 0.045 } } }}
       className="relative w-full overflow-hidden rounded-[26px] border border-heading/20 bg-gradient-to-b from-white/85 via-cream/90 to-peach/65 p-1.5 shadow-[0_4px_14px_-10px_color-mix(in_srgb,var(--heading)_18%,transparent)] backdrop-blur-sm"
     >
